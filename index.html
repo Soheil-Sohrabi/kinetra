@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nike: Air Max and street sneakers</title>
+  <meta name="description" content="A portfolio concept Nike sneaker shop: Air Max pairs on a dark animated stage, with a dial picker, filters and a demo checkout.">
+  <meta name="theme-color" content="#1b1b1f">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/src/style.css">
+  <link rel="canonical" href="https://kinetra-soheil.netlify.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Kinetra">
+  <meta property="og:title" content="Kinetra | Website by Soheil Sohrabi">
+  <meta property="og:description" content="Dark, animated sneaker shop concept: turn the dial and the next pair flies in with its other angles, then pick a size and check out through a demo bag.">
+  <meta property="og:url" content="https://kinetra-soheil.netlify.app/">
+  <meta property="og:image" content="https://soheilsohrabi.com/assets/og/kinetra.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Kinetra website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kinetra | Website by Soheil Sohrabi">
+  <meta name="twitter:description" content="Dark, animated sneaker shop concept: turn the dial and the next pair flies in with its other angles, then pick a size and check out through a demo bag.">
+  <meta name="twitter:image" content="https://soheilsohrabi.com/assets/og/kinetra.jpg">
+</head>
+<body class="is-loading">
+  <svg width="0" height="0" class="sprite" aria-hidden="true">
+    <symbol id="mark" viewBox="0 0 64 64"><path d="M22 14 14 50M22 14 36 50l8-36" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M48 50h8" stroke="currentColor" stroke-width="4" stroke-linecap="round" opacity=".55"/></symbol>
+    <symbol id="bag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1 12.2a1 1 0 0 1-1 .8H7a1 1 0 0 1-1-.8Z"/><path d="M9 10V6.5a3 3 0 0 1 6 0V10"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></symbol>
+    <symbol id="grid" viewBox="0 0 24 24" fill="currentColor"><rect x="4" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.6"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24" fill="currentColor"><rect x="6.5" y="5" width="4" height="14" rx="1"/><rect x="13.5" y="5" width="4" height="14" rx="1"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5Z"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  </svg>
+
+  <!-- loader: the Swoosh sprints in on speed lines, then the credit -->
+  <div class="loader" role="status" aria-label="Loading. Coded and maintained by Soheil Sohrabi">
+    <div class="loader__run" aria-hidden="true">
+      <i class="loader__speed"></i><i class="loader__speed"></i><i class="loader__speed"></i>
+      <img class="loader__mark loader__mark--img" src="/img/nike-logo-sm.png" alt="" width="240" height="85">
+    </div>
+    <p class="loader__line" aria-hidden="true"><span>coded</span> <span>&amp;</span> <span>maintained</span> <span>by</span></p>
+    <p class="loader__name" aria-hidden="true">Soheil Sohrabi</p>
+    <div class="loader__bar" aria-hidden="true"><span></span></div>
+  </div>
+
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap top__in">
+      <a class="logo" href="#top" aria-label="Nike home"><img class="logo__mark" src="/img/nike-logo-sm.png" alt="" width="240" height="85"><span>Nike</span></a>
+      <nav class="nav" aria-label="Main">
+        <a href="#top">Home</a><a href="#shop" data-filter-link="All">Offers</a><a href="#shop" data-filter-link="All">Collections</a><a href="#contact">Contact</a>
+      </nav>
+      <form class="search" role="search" action="#shop">
+        <label class="sr" for="q">Search shoes</label>
+        <svg aria-hidden="true"><use href="#search"/></svg>
+        <input id="q" type="search" placeholder="Search" autocomplete="off">
+      </form>
+      <button class="bag-btn" type="button" aria-controls="cart" aria-expanded="false" aria-label="Open bag, 0 items">
+        <svg aria-hidden="true"><use href="#bag"/></svg><span class="bag-btn__n" aria-hidden="true">0</span>
+      </button>
+      <a class="grid-link" href="#shop" aria-label="Browse all shoes"><svg aria-hidden="true"><use href="#grid"/></svg></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- hero: dark stage, liquid swirl, one big cut-out shoe, colourway tiles, and a dial picker on the right -->
+    <section class="hero" id="top" aria-labelledby="hero-name">
+      <span class="hero__word" aria-hidden="true">Nike</span>
+      <svg class="hero__swirl" viewBox="0 0 800 800" aria-hidden="true">
+        <defs>
+          <linearGradient id="sw1" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#ff9a3c"/><stop offset=".45" stop-color="#ff3b6b"/><stop offset="1" stop-color="#7b3cff"/></linearGradient>
+          <linearGradient id="sw2" x1="0" y1="1" x2="1" y2=".2"><stop offset="0" stop-color="#3c8dff"/><stop offset=".55" stop-color="#b13cff"/><stop offset="1" stop-color="#ff4f8b"/></linearGradient>
+          <filter id="swb" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="28"/></filter>
+        </defs>
+        <g filter="url(#swb)" opacity=".7"><path d="M-60 860C110 640 170 470 380 400S690 330 830 150" stroke="url(#sw1)" stroke-width="180" fill="none" stroke-linecap="round"/></g>
+        <path class="sw-a" d="M-60 860C110 640 170 470 380 400S690 330 830 150" stroke="url(#sw1)" stroke-width="120" fill="none" stroke-linecap="round"/>
+        <path class="sw-b" d="M-90 720C70 590 220 540 360 495S610 440 760 280" stroke="url(#sw2)" stroke-width="64" fill="none" stroke-linecap="round"/>
+        <path class="sw-c" d="M-40 900C120 790 200 700 330 655" stroke="#ffb03b" stroke-width="22" fill="none" stroke-linecap="round" opacity=".7"/>
+        <path d="M-30 800C130 610 190 470 380 418" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" opacity=".35"/>
+      </svg>
+      <div class="wrap hero__in">
+        <div class="hero__copy">
+          <p class="eyebrow">New season drop</p>
+          <h1 id="hero-name" class="hero__name">Nike Air Max 1 “Chili 2.0”</h1>
+          <p class="hero__price">£140</p>
+          <fieldset class="hero__colours">
+            <legend>Colours</legend>
+            <div class="dots" data-hero-colours></div>
+          </fieldset>
+          <fieldset class="hero__sizes">
+            <legend>Size (UK) <span class="req">required</span></legend>
+            <div class="sizes" data-sizes="hero"></div>
+          </fieldset>
+          <p class="hero__err" role="alert" hidden>Pick a size first.</p>
+          <div class="hero__actions">
+            <button class="btn btn--pink" type="button" data-hero-add>Buy</button>
+            <button class="link-btn" type="button" data-hero-view>View details</button>
+          </div>
+        </div>
+        <div class="hero__stage">
+          <div class="hero__shoe"><img class="hero__img" src="/img/chili-side-cut.webp" alt="Nike Air Max 1 Chili 2.0 in white, grey and black with a red Swoosh" width="927" height="461"></div>
+          <div class="tiles" role="group" aria-label="Other views"></div>
+        </div>
+      </div>
+      <div class="dial" role="group" aria-label="Choose a pair">
+        <div class="dial__arc" aria-hidden="true"></div>
+        <i class="dial__knob" aria-hidden="true"></i>
+        <div class="dial__items"></div>
+      </div>
+      <button class="hero__play" type="button" aria-pressed="false"><span class="sr">Pause the rotating pairs</span><svg aria-hidden="true"><use href="#pause"/></svg></button>
+    </section>
+    <section class="shop" id="shop" aria-labelledby="shop-title">
+      <div class="wrap">
+        <div class="shop__head">
+          <div>
+            <p class="eyebrow">The line-up</p>
+            <h2 id="shop-title">Every pair, every colourway</h2>
+          </div>
+          <div class="shop__tools">
+            <div class="chips" role="group" aria-label="Filter by type"></div>
+            <label class="sort"><span>Sort</span>
+              <select id="sort">
+                <option value="featured">Featured</option>
+                <option value="low">Price: low to high</option>
+                <option value="high">Price: high to low</option>
+              </select>
+            </label>
+          </div>
+        </div>
+        <p class="shop__count" aria-live="polite"></p>
+        <ul class="grid" role="list"></ul>
+      </div>
+    </section>
+
+    <section class="story" id="story" aria-labelledby="story-title">
+      <div class="wrap story__in">
+        <h2 id="story-title">Built light. Built to <em>keep moving.</em></h2>
+        <ul class="story__list" role="list">
+          <li><b>01</b><h3>Air you can see</h3><p>Visible Air units in the heel soak up every step, from the 1987 original to today.</p></li>
+          <li><b>02</b><h3>Picked pair by pair</h3><p>A short line-up of pairs we would wear ourselves, shot from every angle.</p></li>
+          <li><b>03</b><h3>30-day trial</h3><p>Wear them outside. If they're not right, send them back for free.</p></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot" id="contact">
+    <div class="wrap foot__in">
+      <a class="logo logo--foot" href="#top" aria-label="Nike, back to top"><img class="logo__mark" src="/img/nike-logo-sm.png" alt="" width="240" height="85"><span>Nike</span></a>
+      <p class="foot__credit">Designed, coded &amp; maintained by <a href="https://soheilsohrabi.com">Soheil Sohrabi</a></p>
+      <p class="foot__note">This is a portfolio concept, not the official Nike store. Nothing is sold and no payment is taken.</p>
+      <p class="foot__photos">Prism Low photo from Unsplash by <a href="https://unsplash.com/photos/dwKiHoqqxk8">Irene Kredenets</a>. Extra colourways are tinted digitally for this concept.</p>
+    </div>
+  </footer>
+
+  <!-- product view -->
+  <dialog class="pv" id="pv" aria-labelledby="pv-name">
+    <form class="pv__in" method="dialog" novalidate>
+      <button class="icon-btn pv__close" type="submit" value="close" aria-label="Close product view"><svg aria-hidden="true"><use href="#close"/></svg></button>
+      <div class="pv__media"><img class="pv__img" src="" alt="" width="1400" height="900"></div>
+      <div class="pv__body">
+        <p class="eyebrow pv__type"></p>
+        <h2 id="pv-name" class="pv__name"></h2>
+        <p class="pv__price"></p>
+        <p class="pv__desc"></p>
+        <fieldset>
+          <legend>Colour <span class="req">required</span></legend>
+          <div class="swatches" data-colours></div>
+        </fieldset>
+        <fieldset>
+          <legend>Size (UK) <span class="req">required</span></legend>
+          <div class="sizes" data-sizes="pv"></div>
+        </fieldset>
+        <p class="pv__err" role="alert" hidden>Pick a size first.</p>
+        <button class="btn btn--pink pv__add" type="button">Add to bag</button>
+        <p class="pv__fine">Colourways are a tinted preview. Free delivery over £100 · 30-day returns</p>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- bag drawer -->
+  <div class="scrim" hidden></div>
+  <aside class="cart" id="cart" aria-label="Your bag" aria-hidden="true" inert>
+    <div class="cart__head">
+      <h2>Your bag</h2>
+      <button class="icon-btn" type="button" data-close-cart aria-label="Close bag"><svg aria-hidden="true"><use href="#close"/></svg></button>
+    </div>
+    <ul class="cart__lines" role="list"></ul>
+    <p class="cart__empty">Your bag is empty. Pick a pair and a size to start.</p>
+    <div class="cart__foot">
+      <p class="cart__row"><span>Subtotal</span><span data-sub>£0</span></p>
+      <p class="cart__row"><span>Delivery</span><span data-del>£0</span></p>
+      <p class="cart__row cart__row--total"><span>Total</span><span data-total>£0</span></p>
+      <button class="btn btn--pink cart__go" type="button">Checkout <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+      <p class="cart__demo">This is a demo shop. Checkout takes no payment.</p>
+    </div>
+  </aside>
+
+  <!-- demo checkout -->
+  <dialog class="co" id="co" aria-labelledby="co-title">
+    <form class="co__form" novalidate>
+      <button class="icon-btn co__close" type="button" data-close-co aria-label="Close checkout"><svg aria-hidden="true"><use href="#close"/></svg></button>
+      <h2 id="co-title">Checkout</h2>
+      <p class="co__demo"><b>This is a demo.</b> No payment is taken and nothing you type is sent anywhere.</p>
+      <p class="co__key">Fields marked <span class="req">required</span> must be filled in. The rest are optional.</p>
+      <div class="field"><label for="co-name">Full name <span class="req">required</span></label><input id="co-name" name="name" autocomplete="name" required></div>
+      <div class="field"><label for="co-email">Email <span class="req">required</span></label><input id="co-email" name="email" type="email" autocomplete="email" required></div>
+      <div class="field"><label for="co-addr">Address <span class="req">required</span></label><input id="co-addr" name="address" autocomplete="street-address" required></div>
+      <div class="field field--half"><label for="co-post">Postcode <span class="req">required</span></label><input id="co-post" name="postcode" autocomplete="postal-code" required></div>
+      <div class="field field--half"><label for="co-phone">Phone <span class="opt">optional</span></label><input id="co-phone" name="phone" type="tel" autocomplete="tel"></div>
+      <div class="field"><label for="co-note">Delivery note <span class="opt">optional</span></label><textarea id="co-note" name="note" rows="2"></textarea></div>
+      <p class="co__total"></p>
+      <button class="btn btn--pink co__submit" type="submit">Place demo order</button>
+    </form>
+    <div class="co__done" hidden>
+      <h2 tabindex="-1">Order placed (demo)</h2>
+      <p class="co__ref"></p>
+      <p>Nothing was charged and nothing was sent. In a real shop, this is where your confirmation email would go out.</p>
+      <button class="btn btn--pink" type="button" data-close-co>Back to the shop</button>
+    </div>
+  </dialog>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
